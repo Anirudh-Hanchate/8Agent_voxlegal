@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VoxLegal — AI Legal Operating System</title>
+  <meta name="description" content="VoxLegal is an 8-agent AI Legal Operating System for Indian law. Get case analysis, legal procedures, document checklists, and risk assessment — all by voice or text." />
+  <link rel="stylesheet" href="/static/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚖️</text></svg>" />
+</head>
+<body>
+  <div class="app">
+
+    <!-- Top Bar -->
+    <header class="top-bar">
+      <div class="logo">
+        <div class="logo-icon">V</div>
+        <div class="logo-text-group">
+          <span class="logo-text">VoxLegal</span>
+          <span class="logo-subtitle">AI Legal Operating System</span>
+        </div>
+      </div>
+      <div class="header-right">
+        <div class="mode-toggle" id="modeToggle">
+          <button class="mode-btn active" data-mode="agent" id="agentModeBtn">🧠 8-Agent</button>
+          <button class="mode-btn" data-mode="chat" id="chatModeBtn">💬 Chat</button>
+        </div>
+        <div class="status-badge inactive" id="statusBadge">
+          <span class="status-dot"></span>
+          <span id="statusText">Initializing…</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Audio Visualizer -->
+    <section class="visualizer-section">
+      <div class="canvas-container" id="canvasContainer">
+        <canvas id="audioCanvas" width="520" height="520"></canvas>
+        <div class="canvas-glow"></div>
+      </div>
+      <div class="live-transcript" id="liveTranscript">Speak naturally — VoxLegal is listening</div>
+
+      <!-- Language & Tone Controls -->
+      <div class="controls-row">
+        <div class="language-selector" id="languageSelector">
+          <label class="selector-label" for="langSelect">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12.87 15.07l-2.54-2.51.03-.03A17.52 17.52 0 0014.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"/></svg>
+            Language
+          </label>
+          <select id="langSelect">
+            <option value="auto">Auto-Detect (Whisper)</option>
+            <option value="en-IN">English</option>
+          </select>
+        </div>
+
+        <!-- Tone Selector -->
+        <div class="tone-selector" id="toneSelector">
+          <button class="tone-pill active" data-tone="empathetic">Empathetic</button>
+          <button class="tone-pill" data-tone="calm">Calm</button>
+          <button class="tone-pill" data-tone="professional">Professional</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hidden audio element for TTS playback -->
+    <audio id="ttsAudio" preload="none"></audio>
+
+    <!-- Conversation Thread -->
+    <section class="conversation-area" id="conversationArea">
+      <div class="empty-state" id="emptyState">
+        <div class="empty-state-icon">⚖️</div>
+        <h1 class="empty-state-title">AI Legal Operating System</h1>
+        <p class="empty-state-desc">Ask any question about Indian law — VoxLegal's 8 AI agents will analyze your case, find relevant laws, outline procedures, and assess risks.</p>
+        <div class="agent-chips">
+          <span class="agent-chip">🧠 Case Analysis</span>
+          <span class="agent-chip">📚 Legal Research</span>
+          <span class="agent-chip">🗺️ Procedure GPS</span>
+          <span class="agent-chip">📋 Documents</span>
+          <span class="agent-chip">⚠️ Risk Check</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mic Permission Bar (shown until mic is granted) -->
+    <div class="mic-permission-bar hidden" id="micPermissionBar">
+      <span class="mic-icon">🎙️</span>
+      <span>Tap to enable always-on listening</span>
+    </div>
+
+    <!-- Bottom Input Bar -->
+    <div class="input-bar" id="inputBar">
+      <input type="text" id="textInput" placeholder="Describe your legal situation…" autocomplete="off" />
+      <button class="send-btn" id="sendBtn" aria-label="Send question">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+        </svg>
+      </button>
+    </div>
+
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

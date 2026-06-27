@@ -1,0 +1,95 @@
+# VoxLegal — Render Blueprint
+# Deploys all services from this monorepo
+# Usage: Connect this repo to Render and it auto-deploys all services
+
+services:
+  # ── API Gateway (Central Orchestrator) ──
+  - type: web
+    name: voxlegal-gateway
+    runtime: python
+    rootDir: services/gateway
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: AGENT_CASE_URL
+        value: https://voxlegal-agent-case.onrender.com
+      - key: AGENT_LEGAL_URL
+        value: https://voxlegal-agent-legal.onrender.com
+      - key: AGENT_PROCEDURE_URL
+        value: https://voxlegal-agent-procedure.onrender.com
+      - key: AGENT_ESCALATION_URL
+        value: https://voxlegal-agent-escalation.onrender.com
+    plan: free
+
+  # ── Agent 1: Case Understanding ──
+  - type: web
+    name: voxlegal-agent-case
+    runtime: python
+    rootDir: services/agent-case
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false  # Set manually in Render dashboard
+      - key: LLM_MODEL
+        value: llama-3.3-70b-versatile
+    plan: free
+
+  # ── Agent 2: Legal Retrieval (has its own ChromaDB) ──
+  - type: web
+    name: voxlegal-agent-legal
+    runtime: python
+    rootDir: services/agent-legal
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
+      - key: LLM_MODEL
+        value: llama-3.3-70b-versatile
+      - key: CHROMA_DB_PATH
+        value: ./data/law_db
+    plan: free
+    disk:
+      name: legal-db
+      mountPath: /opt/render/project/src/data
+      sizeGB: 1
+
+  # ── Agent 4: Procedure Navigation (has procedures.json) ──
+  - type: web
+    name: voxlegal-agent-procedure
+    runtime: python
+    rootDir: services/agent-procedure
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
+      - key: LLM_MODEL
+        value: llama-3.3-70b-versatile
+    plan: free
+
+  # ── Agent 8: Escalation (no LLM, no DB — lightest) ──
+  - type: web
+    name: voxlegal-agent-escalation
+    runtime: python
+    rootDir: services/agent-escalation
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    plan: free
+
+  # ── Frontend Dashboard (Static Site) ──
+  - type: web
+    name: voxlegal-dashboard
+    runtime: static
+    rootDir: dashboard
+    buildCommand: echo "Static site — no build needed"
+    staticPublishPath: .
+    headers:
+      - path: /*
+        name: Access-Control-Allow-Origin
+        value: "*"
+    envVars:
+      - key: GATEWAY_URL
+        value: https://voxlegal-gateway.onrender.com
+    plan: free

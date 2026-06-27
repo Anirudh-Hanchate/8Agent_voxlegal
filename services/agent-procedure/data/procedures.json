@@ -1,0 +1,407 @@
+{
+    "procedures": [
+        {
+            "id": "fir",
+            "title": "Filing a First Information Report (FIR)",
+            "description": "How to register a criminal complaint with the police",
+            "case_types": ["criminal"],
+            "keywords": ["fir", "police complaint", "theft", "assault", "robbery", "murder", "fraud", "cheating", "kidnapping"],
+            "steps": [
+                {
+                    "action": "Go to the nearest police station (jurisdiction where the crime occurred)",
+                    "where": "Local Police Station — SHO (Station House Officer)",
+                    "documents": ["ID proof (Aadhaar/Voter ID)", "Written complaint with details"],
+                    "timeline": "Immediately or as soon as possible",
+                    "fee": "Free — No fee for filing FIR"
+                },
+                {
+                    "action": "Narrate the incident to the SHO and give your written complaint. The police MUST register the FIR for cognizable offences (Section 154 CrPC / Section 173 BNSS)",
+                    "where": "Police Station",
+                    "documents": ["Written complaint describing the incident with dates, places, and persons involved"],
+                    "timeline": "Same day",
+                    "fee": "Free"
+                },
+                {
+                    "action": "Collect the FIR copy. The police are legally required to give you a free copy (Section 154(2) CrPC)",
+                    "where": "Police Station",
+                    "documents": [],
+                    "timeline": "Same day",
+                    "fee": "Free"
+                },
+                {
+                    "action": "If police refuse to register FIR: Send written complaint to Superintendent of Police (SP) by registered post (Section 154(3) CrPC)",
+                    "where": "Office of SP / SSP",
+                    "documents": ["Copy of complaint", "Proof of police refusal (if any)", "Registered post receipt"],
+                    "timeline": "Within 1 week of refusal",
+                    "fee": "Postal charges only"
+                },
+                {
+                    "action": "If SP also does not act: File a complaint before the Magistrate under Section 156(3) CrPC / Section 175(3) BNSS",
+                    "where": "Court of Judicial Magistrate First Class (JMFC)",
+                    "documents": ["Written complaint", "Evidence of police refusal", "Any supporting evidence"],
+                    "timeline": "No strict deadline, but sooner is better",
+                    "fee": "Court fee (nominal, varies by state)"
+                },
+                {
+                    "action": "Follow up with the Investigation Officer (IO) periodically for investigation status",
+                    "where": "Police Station",
+                    "documents": ["FIR copy for reference"],
+                    "timeline": "Ongoing — investigation can take 60-90 days",
+                    "fee": "Free"
+                }
+            ]
+        },
+        {
+            "id": "consumer_complaint",
+            "title": "Filing a Consumer Complaint",
+            "description": "How to file a complaint under the Consumer Protection Act 2019",
+            "case_types": ["consumer"],
+            "keywords": ["consumer", "defective product", "deficient service", "refund", "replacement", "unfair trade", "e-commerce", "online shopping"],
+            "steps": [
+                {
+                    "action": "Send a written notice/complaint to the seller/service provider demanding resolution",
+                    "where": "Send by registered post / email to the company",
+                    "documents": ["Written complaint with specific demands", "Product/service purchase proof"],
+                    "timeline": "Allow 15-30 days for response",
+                    "fee": "Postal charges only"
+                },
+                {
+                    "action": "If unresolved, file complaint on the National Consumer Helpline (NCH) — call 1800-11-4000 or online at consumerhelpline.gov.in",
+                    "where": "Online portal: consumerhelpline.gov.in or phone: 1800-11-4000",
+                    "documents": ["Purchase invoice/receipt", "Copy of complaint sent", "Photos/evidence of defect"],
+                    "timeline": "Can file anytime, mediation takes 15-30 days",
+                    "fee": "Free"
+                },
+                {
+                    "action": "If still unresolved, file complaint at the appropriate Consumer Commission based on the value of goods/services",
+                    "where": "District Commission (up to ₹1 crore) | State Commission (₹1-10 crore) | National Commission (above ₹10 crore)",
+                    "documents": ["Complaint on plain paper or prescribed format", "All purchase proof", "Communication with seller", "Evidence of defect/deficiency", "ID proof"],
+                    "timeline": "Must file within 2 years of cause of action (Section 69, CPA 2019)",
+                    "fee": "District: ₹200 to ₹5,000 depending on claim | State: ₹2,000 to ₹15,000 | National: ₹5,000 to ₹25,000"
+                },
+                {
+                    "action": "Alternatively, file online on e-daakhil.nic.in (e-filing portal for consumer complaints)",
+                    "where": "Online: e-daakhil.nic.in",
+                    "documents": ["Scanned copies of all documents", "Digital signature or e-sign via Aadhaar"],
+                    "timeline": "Same as above",
+                    "fee": "Same as physical filing"
+                },
+                {
+                    "action": "Attend hearings at the Consumer Commission. You can argue your own case (no lawyer required)",
+                    "where": "Consumer Commission office in your district/state",
+                    "documents": ["All original documents", "Copies for the opposite party"],
+                    "timeline": "First hearing within 21 days of admission. Cases should be disposed within 3-5 months",
+                    "fee": "No additional fee"
+                },
+                {
+                    "action": "If the order is not complied with, file an execution application",
+                    "where": "Same Consumer Commission",
+                    "documents": ["Copy of the order", "Proof of non-compliance"],
+                    "timeline": "Within 3 years of the order",
+                    "fee": "Nominal"
+                }
+            ]
+        },
+        {
+            "id": "labour_complaint",
+            "title": "Filing a Labour / Employment Complaint",
+            "description": "How to file a complaint for wrongful termination, unpaid wages, or other employment disputes",
+            "case_types": ["employment"],
+            "keywords": ["termination", "fired", "wages", "salary", "employment", "labour", "retrenchment", "employer", "job", "PF", "gratuity"],
+            "steps": [
+                {
+                    "action": "Issue a legal notice to your employer demanding resolution (reinstatement / compensation / unpaid dues)",
+                    "where": "Send via registered post with acknowledgment due (RPAD) to the employer's registered address",
+                    "documents": ["Legal notice (drafted by you or a lawyer)", "Employment contract/offer letter", "Termination letter", "Salary slips"],
+                    "timeline": "Give 30 days for reply",
+                    "fee": "Postal charges + lawyer fee for drafting (₹1,000 - ₹5,000 approx)"
+                },
+                {
+                    "action": "If unresolved, file a complaint before the Labour Commissioner / Conciliation Officer",
+                    "where": "Office of the Labour Commissioner in your district",
+                    "documents": ["Written complaint", "Copy of legal notice & reply", "Employment proof (offer letter, ID card, salary slips)", "Termination letter"],
+                    "timeline": "Conciliation proceedings within 14 days of complaint",
+                    "fee": "Free"
+                },
+                {
+                    "action": "Attend conciliation / mediation proceedings",
+                    "where": "Labour Commissioner's office",
+                    "documents": ["All employment records", "Attendance records", "PF/ESI statements"],
+                    "timeline": "Conciliation should conclude within 1-2 months",
+                    "fee": "Free"
+                },
+                {
+                    "action": "If conciliation fails, raise an Industrial Dispute. The Labour Commissioner will refer it to the Labour Court / Industrial Tribunal",
+                    "where": "Labour Court / Industrial Tribunal",
+                    "documents": ["Statement of claim", "All evidence", "Conciliation failure report"],
+                    "timeline": "Cases typically take 1-3 years in Labour Court",
+                    "fee": "Court fee varies by state (typically ₹500 - ₹2,000)"
+                },
+                {
+                    "action": "For unpaid wages specifically: File complaint under Payment of Wages Act before the Authority appointed under Section 15",
+                    "where": "Office of the Authority under Payment of Wages Act (usually Labour Commissioner)",
+                    "documents": ["Proof of employment", "Salary records", "Bank statements showing non-payment"],
+                    "timeline": "Must file within 12 months of wage due date",
+                    "fee": "Free"
+                },
+                {
+                    "action": "For gratuity claims: Apply to the Controlling Authority under Payment of Gratuity Act (Section 7)",
+                    "where": "Controlling Authority (Labour Commissioner / Assistant Labour Commissioner)",
+                    "documents": ["Form I (Application for gratuity)", "Proof of 5+ years service", "Last drawn salary proof"],
+                    "timeline": "Must apply within 30 days of gratuity becoming payable",
+                    "fee": "Free"
+                }
+            ]
+        },
+        {
+            "id": "divorce",
+            "title": "Filing for Divorce",
+            "description": "How to file for divorce under Hindu Marriage Act, Special Marriage Act, or personal laws",
+            "case_types": ["family"],
+            "keywords": ["divorce", "separation", "marriage", "mutual consent", "cruelty", "desertion", "maintenance", "alimony", "custody"],
+            "steps": [
+                {
+                    "action": "Decide on type of divorce: Mutual Consent (Section 13B, Hindu Marriage Act) or Contested Divorce (Section 13)",
+                    "where": "Consult a family lawyer for guidance",
+                    "documents": ["Marriage certificate", "Evidence of marriage (photos, invitation cards)"],
+                    "timeline": "Initial consultation",
+                    "fee": "Lawyer consultation: ₹500 - ₹5,000"
+                },
+                {
+                    "action": "For Mutual Consent: File joint petition in Family Court with both spouses signing",
+                    "where": "Family Court having jurisdiction (where marriage was solemnized OR where the couple last resided together OR where the wife currently resides)",
+                    "documents": ["Joint petition", "Marriage certificate", "Address proof", "Income proof of both parties", "Details of assets and liabilities", "Agreement on alimony/maintenance", "Agreement on child custody"],
+                    "timeline": "First motion hearing within 1-2 months of filing",
+                    "fee": "Court fee: ₹500 - ₹5,000 (varies by state)"
+                },
+                {
+                    "action": "Wait for the cooling-off period (6 months minimum, can be waived by court in some cases)",
+                    "where": "N/A — statutory waiting period",
+                    "documents": [],
+                    "timeline": "6 to 18 months from first motion",
+                    "fee": "None"
+                },
+                {
+                    "action": "File second motion petition. Both parties must appear and confirm they still want divorce",
+                    "where": "Same Family Court",
+                    "documents": ["Second motion petition", "Original marriage certificate"],
+                    "timeline": "After 6 months from first motion",
+                    "fee": "Nominal court fee"
+                },
+                {
+                    "action": "Obtain divorce decree from the court",
+                    "where": "Family Court",
+                    "documents": [],
+                    "timeline": "Mutual consent: 6-18 months total. Contested: 2-5 years",
+                    "fee": "None"
+                }
+            ]
+        },
+        {
+            "id": "legal_notice",
+            "title": "Sending a Legal Notice",
+            "description": "How to send a legal notice before filing a lawsuit",
+            "case_types": ["civil", "consumer", "employment", "property"],
+            "keywords": ["legal notice", "notice", "demand", "warning", "sue", "lawsuit", "claim"],
+            "steps": [
+                {
+                    "action": "Draft the legal notice including: sender's details, recipient's details, facts of the dispute, legal provisions violated, specific demands, and deadline for response",
+                    "where": "Can self-draft or hire a lawyer",
+                    "documents": ["All evidence supporting your claim", "Previous correspondence", "Contracts/agreements"],
+                    "timeline": "1-3 days for drafting",
+                    "fee": "Self-drafted: Free | Lawyer: ₹1,000 - ₹10,000"
+                },
+                {
+                    "action": "Print the legal notice on a stamp paper or plain paper. Make 3 copies",
+                    "where": "Local stamp paper vendor or printout shop",
+                    "documents": ["Legal notice draft"],
+                    "timeline": "Same day",
+                    "fee": "Stamp paper: ₹10 - ₹100"
+                },
+                {
+                    "action": "Send via Registered Post with Acknowledgment Due (RPAD) through India Post. Keep the postal receipt and tracking number",
+                    "where": "Post Office",
+                    "documents": ["Legal notice", "Envelope addressed to recipient"],
+                    "timeline": "Delivery: 3-7 days",
+                    "fee": "RPAD charges: ₹50 - ₹100"
+                },
+                {
+                    "action": "Wait for the deadline mentioned in the notice (usually 15-30 days). Keep the delivery receipt/acknowledgment",
+                    "where": "N/A — waiting period",
+                    "documents": ["Postal receipt", "Tracking proof"],
+                    "timeline": "15-30 days",
+                    "fee": "None"
+                },
+                {
+                    "action": "If no response or unsatisfactory response: Proceed to file a case in the appropriate court/forum",
+                    "where": "Civil Court / Consumer Forum / Labour Court (depending on matter)",
+                    "documents": ["Copy of legal notice", "Postal receipt", "Acknowledgment card", "All supporting evidence"],
+                    "timeline": "After notice period expires",
+                    "fee": "Court fees vary"
+                }
+            ]
+        },
+        {
+            "id": "rti",
+            "title": "Filing an RTI Application",
+            "description": "How to file a Right to Information application under the RTI Act 2005",
+            "case_types": ["civil", "constitutional"],
+            "keywords": ["rti", "right to information", "government information", "transparency", "public authority"],
+            "steps": [
+                {
+                    "action": "Write an RTI application addressed to the Public Information Officer (PIO) of the relevant government department",
+                    "where": "Can be submitted in person, by post, or online",
+                    "documents": ["RTI application on plain paper", "No ID proof needed — anyone can file"],
+                    "timeline": "Anytime",
+                    "fee": "₹10 (central govt) | Varies for state govt (₹10-₹50)"
+                },
+                {
+                    "action": "Submit the application with the fee. For Central Government, file online at rtionline.gov.in",
+                    "where": "Online: rtionline.gov.in | In person: PIO office | By post: RPAD to PIO",
+                    "documents": ["RTI application", "Fee payment proof (IPO/DD/cash/online)"],
+                    "timeline": "Same day",
+                    "fee": "₹10 + postal charges"
+                },
+                {
+                    "action": "Wait for the response. PIO must respond within 30 days (48 hours for life/liberty matters)",
+                    "where": "Response comes by post or email",
+                    "documents": [],
+                    "timeline": "30 days (can extend by 5 days if transferred to another PIO)",
+                    "fee": "Additional fees may apply for photocopies (₹2/page)"
+                },
+                {
+                    "action": "If no response or unsatisfactory response: File First Appeal with the First Appellate Authority within 30 days",
+                    "where": "First Appellate Authority (officer senior to PIO)",
+                    "documents": ["Copy of original RTI", "Reply received (or proof of non-reply)", "Appeal letter"],
+                    "timeline": "Within 30 days of response / expected response date",
+                    "fee": "Free (no fee for appeals)"
+                },
+                {
+                    "action": "If first appeal fails: File Second Appeal with the Central/State Information Commission within 90 days",
+                    "where": "Central Information Commission (CIC) or State Information Commission",
+                    "documents": ["Copy of RTI", "First appeal", "All replies", "Second appeal letter"],
+                    "timeline": "Within 90 days of first appeal decision",
+                    "fee": "Free"
+                }
+            ]
+        },
+        {
+            "id": "pil",
+            "title": "Filing a Public Interest Litigation (PIL)",
+            "description": "How to file a PIL for matters affecting public interest",
+            "case_types": ["constitutional"],
+            "keywords": ["pil", "public interest", "writ petition", "fundamental rights", "article 32", "article 226"],
+            "steps": [
+                {
+                    "action": "Identify the public interest issue. PIL cannot be filed for personal grievances — it must affect a group or the public",
+                    "where": "Self-research or consult an advocate",
+                    "documents": ["Evidence of the public interest issue", "News reports", "Data/statistics"],
+                    "timeline": "Research phase",
+                    "fee": "None"
+                },
+                {
+                    "action": "Draft the PIL petition. Include: facts, fundamental rights violated, prayers (specific relief sought), and supporting evidence",
+                    "where": "Consult a senior advocate (highly recommended)",
+                    "documents": ["PIL petition draft", "All supporting evidence", "Affidavit"],
+                    "timeline": "1-2 weeks for drafting",
+                    "fee": "Advocate fees: ₹10,000 - ₹1,00,000+"
+                },
+                {
+                    "action": "File the PIL in the High Court (Article 226) or Supreme Court (Article 32 — only for fundamental rights violations)",
+                    "where": "High Court: for state-level issues | Supreme Court: for national issues or fundamental rights",
+                    "documents": ["PIL petition", "Affidavit", "All annexures", "Vakalat/authorization"],
+                    "timeline": "Listing for hearing: 1-4 weeks",
+                    "fee": "Court fee: ₹500 - ₹5,000 (varies)"
+                },
+                {
+                    "action": "Appear for hearing or have your advocate represent you",
+                    "where": "High Court / Supreme Court",
+                    "documents": ["All filed documents", "Additional evidence if any"],
+                    "timeline": "Ongoing — PILs can take months to years",
+                    "fee": "Advocate appearance fees"
+                }
+            ]
+        },
+        {
+            "id": "cyber_complaint",
+            "title": "Filing a Cyber Crime Complaint",
+            "description": "How to file a complaint for online fraud, hacking, cyberstalking, or other cyber crimes",
+            "case_types": ["cyber", "criminal"],
+            "keywords": ["cyber", "online fraud", "hacking", "cyberstalking", "phishing", "social media", "online harassment", "identity theft", "upi fraud", "bank fraud"],
+            "steps": [
+                {
+                    "action": "Report online at the National Cyber Crime Reporting Portal — cybercrime.gov.in",
+                    "where": "Online: cybercrime.gov.in",
+                    "documents": ["Screenshots of the crime", "Transaction details (for fraud)", "URLs/links", "Profile details of accused"],
+                    "timeline": "Immediately — evidence can be lost quickly",
+                    "fee": "Free"
+                },
+                {
+                    "action": "Call the Cyber Crime Helpline: 1930 (for financial cyber fraud)",
+                    "where": "Phone: 1930",
+                    "documents": ["Bank details", "Transaction IDs", "UPI reference numbers"],
+                    "timeline": "Within first few hours of fraud for best chance of recovery",
+                    "fee": "Free"
+                },
+                {
+                    "action": "File an FIR at the nearest Cyber Crime Police Station or regular police station",
+                    "where": "Cyber Crime Police Station (if available in your city) or any police station",
+                    "documents": ["Written complaint", "Screenshots/printouts", "Transaction records", "Device details"],
+                    "timeline": "As soon as possible",
+                    "fee": "Free"
+                },
+                {
+                    "action": "Preserve all digital evidence — do NOT delete messages, emails, or transaction records",
+                    "where": "Your devices",
+                    "documents": ["Screenshots", "Email headers", "Chat logs", "Call records"],
+                    "timeline": "Ongoing",
+                    "fee": "Free"
+                },
+                {
+                    "action": "For bank fraud: Immediately contact your bank to freeze/block the account or card",
+                    "where": "Your bank's helpline or nearest branch",
+                    "documents": ["Account details", "Transaction details"],
+                    "timeline": "Immediately — within 3 days you can get full refund (RBI circular)",
+                    "fee": "Free"
+                }
+            ]
+        },
+        {
+            "id": "property_dispute",
+            "title": "Filing a Property Dispute Case",
+            "description": "How to resolve property disputes — title, possession, boundary, tenant issues",
+            "case_types": ["property", "civil"],
+            "keywords": ["property", "land", "house", "tenant", "landlord", "possession", "title", "encroachment", "registry", "mutation", "boundary"],
+            "steps": [
+                {
+                    "action": "Collect all property-related documents and verify ownership through the Sub-Registrar office",
+                    "where": "Sub-Registrar Office / Revenue Office / Online land records portal",
+                    "documents": ["Sale deed", "Title deed", "Property tax receipts", "Mutation records", "Encumbrance certificate", "Survey/map records"],
+                    "timeline": "1-2 weeks for document collection",
+                    "fee": "Encumbrance certificate: ₹200-₹500 | Certified copies: ₹50-₹200 each"
+                },
+                {
+                    "action": "Send legal notice to the opposing party with your claims and demands",
+                    "where": "Via RPAD (Registered Post Acknowledgment Due)",
+                    "documents": ["Legal notice", "Supporting property documents"],
+                    "timeline": "Allow 15-30 days for response",
+                    "fee": "Lawyer drafting: ₹2,000-₹10,000 | Postal: ₹50-₹100"
+                },
+                {
+                    "action": "If unresolved, file a civil suit in the appropriate court based on property value",
+                    "where": "Civil Court (Munsif Court for lower value | Civil Judge Senior Division for higher value | District Court)",
+                    "documents": ["Plaint (written statement of case)", "All property documents", "Legal notice & reply", "Valuation report", "Court fee stamp"],
+                    "timeline": "Civil suits can take 3-10+ years",
+                    "fee": "Court fee: % of property value (varies by state, typically 1-2%)"
+                },
+                {
+                    "action": "For urgent matters (encroachment, threat of demolition): File for interim relief / temporary injunction",
+                    "where": "Same Civil Court",
+                    "documents": ["Application for injunction", "Proof of urgency", "Property documents"],
+                    "timeline": "Injunction hearing: 1-4 weeks",
+                    "fee": "Additional court fee (nominal)"
+                }
+            ]
+        }
+    ]
+}

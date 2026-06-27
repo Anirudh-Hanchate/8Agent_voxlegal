@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VoxLegal — AI Legal Operating System</title>
+  <meta name="description" content="VoxLegal is an 8-agent AI Legal Operating System for Indian law. Get case analysis, legal procedures, document checklists, and risk assessment." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚖️</text></svg>" />
+</head>
+<body>
+  <div class="app">
+
+    <header class="top-bar">
+      <div class="logo">
+        <div class="logo-icon">V</div>
+        <div class="logo-text-group">
+          <span class="logo-text">VoxLegal</span>
+          <span class="logo-subtitle">AI Legal Operating System</span>
+        </div>
+      </div>
+      <div class="status-badge" id="statusBadge">
+        <span class="status-dot"></span>
+        <span id="statusText">Ready</span>
+      </div>
+    </header>
+
+    <main class="main-content">
+
+      <!-- Input Section -->
+      <section class="input-section">
+        <h1 class="hero-title">Describe your legal situation</h1>
+        <p class="hero-desc">VoxLegal's 8 AI agents will analyze your case, find relevant laws, outline procedures, and assess risks.</p>
+        <div class="input-card">
+          <textarea id="queryInput" placeholder="Example: My employer terminated me without notice after 5 years of service. I was not given any reason. What are my legal options?" rows="4"></textarea>
+          <button class="analyze-btn" id="analyzeBtn">
+            <span class="btn-text">⚡ Analyze with 8 Agents</span>
+            <span class="btn-loading hidden" id="btnLoading">
+              <span class="spinner"></span> Analyzing...
+            </span>
+          </button>
+        </div>
+        <div class="agent-chips">
+          <span class="agent-chip">🧠 Case Analysis</span>
+          <span class="agent-chip">📚 Legal Research</span>
+          <span class="agent-chip">📋 Documents</span>
+          <span class="agent-chip">🗺️ Procedure GPS</span>
+          <span class="agent-chip">⚠️ Risk Check</span>
+        </div>
+      </section>
+
+      <!-- Pipeline Progress -->
+      <section class="pipeline-section hidden" id="pipelineSection">
+        <div class="agent-pipeline" id="agentPipeline"></div>
+      </section>
+
+      <!-- Results Section -->
+      <section class="results-section hidden" id="resultsSection"></section>
+
+    </main>
+
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

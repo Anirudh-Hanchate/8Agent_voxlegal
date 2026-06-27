@@ -1,0 +1,193 @@
+{
+    "checklists": {
+        "employment": {
+            "title": "Employment / Labour Dispute",
+            "required": [
+                "Offer letter / Appointment letter",
+                "Employment contract (if any)",
+                "Termination letter / Suspension letter",
+                "Last 6 months salary slips",
+                "Bank statements showing salary credits",
+                "ID card / Employee badge",
+                "PF (Provident Fund) statement",
+                "ESIC statement (if applicable)"
+            ],
+            "recommended": [
+                "Email correspondence with employer",
+                "Performance appraisal records",
+                "Attendance records",
+                "Any written warnings received",
+                "HR complaint records",
+                "Witness statements from colleagues",
+                "Company policies / HR manual",
+                "Gratuity nomination form"
+            ],
+            "tips": [
+                "Keep digital copies of all documents immediately — employers may restrict access after termination",
+                "Save all SMS/WhatsApp messages with your employer/HR",
+                "Note down names and contact details of potential witnesses"
+            ]
+        },
+        "consumer": {
+            "title": "Consumer Complaint",
+            "required": [
+                "Invoice / Bill / Receipt of purchase",
+                "Product warranty card (if applicable)",
+                "Photos/videos of the defective product or poor service",
+                "Written complaint sent to the seller",
+                "Seller's response (or proof of no response)"
+            ],
+            "recommended": [
+                "Bank/card statement showing payment",
+                "Online order confirmation / tracking details",
+                "Screenshots of product listing / advertisement",
+                "Previous correspondence (emails, chat)",
+                "Expert opinion on defect (if available)",
+                "Witness statements"
+            ],
+            "tips": [
+                "File within 2 years of the issue (limitation period under CPA 2019)",
+                "You don't need a lawyer for Consumer Commission — you can argue your own case",
+                "E-file at e-daakhil.nic.in to save time"
+            ]
+        },
+        "criminal": {
+            "title": "Criminal Matter",
+            "required": [
+                "FIR copy (if already filed)",
+                "ID proof (Aadhaar, Voter ID, Passport)",
+                "Written complaint with detailed facts",
+                "Any physical evidence"
+            ],
+            "recommended": [
+                "Medical reports (for assault/injury cases)",
+                "CCTV footage",
+                "Photographs of scene/injuries",
+                "Witness details and statements",
+                "Phone records / call logs",
+                "Previous police complaints (if any)"
+            ],
+            "tips": [
+                "File FIR as soon as possible — delays weaken the case",
+                "Police CANNOT refuse to file FIR for cognizable offences",
+                "Get the FIR copy — it is your legal right under Section 154(2) CrPC"
+            ]
+        },
+        "family": {
+            "title": "Family / Matrimonial Dispute",
+            "required": [
+                "Marriage certificate",
+                "Evidence of marriage (photos, invitation cards)",
+                "Address proof of both parties",
+                "Income proof of both parties (salary slips, ITR, bank statements)"
+            ],
+            "recommended": [
+                "Evidence of cruelty / domestic violence (if applicable)",
+                "Medical reports",
+                "Police complaints / NCW complaints",
+                "Details of marital assets and liabilities",
+                "Children's birth certificates",
+                "School records of children",
+                "Photographs and communication records",
+                "Prenuptial agreement (if any)",
+                "Stridhan (dowry items) list"
+            ],
+            "tips": [
+                "For domestic violence: File complaint under Protection of Women from Domestic Violence Act 2005",
+                "Mutual consent divorce is faster and less costly",
+                "Maintenance can be claimed even during divorce proceedings"
+            ]
+        },
+        "property": {
+            "title": "Property Dispute",
+            "required": [
+                "Sale deed / Title deed",
+                "Property tax receipts",
+                "Encumbrance certificate",
+                "Mutation / Revenue records",
+                "Survey number and property map"
+            ],
+            "recommended": [
+                "Chain of title documents (previous sale deeds)",
+                "Building plan approval (for construction disputes)",
+                "Occupancy certificate",
+                "Lease agreement / Rent agreement (for tenant disputes)",
+                "Rent receipts",
+                "Photographs of the property",
+                "Utility bills (electricity, water) as proof of possession",
+                "Will or succession certificate (for inheritance disputes)"
+            ],
+            "tips": [
+                "Always get an Encumbrance Certificate before buying property",
+                "Verify property title independently — don't rely solely on seller's documents",
+                "Property disputes have long litigation timelines — consider mediation first"
+            ]
+        },
+        "cyber": {
+            "title": "Cyber Crime",
+            "required": [
+                "Screenshots of the cyber crime (messages, posts, transactions)",
+                "Transaction details (UPI ID, bank account, amount, date)",
+                "FIR copy or cybercrime.gov.in complaint number",
+                "ID proof"
+            ],
+            "recommended": [
+                "Email headers (for phishing/spoofing cases)",
+                "Chat logs and conversation history",
+                "Social media profile URLs of the accused",
+                "IP address details (if available)",
+                "Device details (phone model, IMEI number)",
+                "Bank statements showing unauthorized transactions",
+                "Call recording (if legally obtained)"
+            ],
+            "tips": [
+                "Act FAST — call 1930 within hours of financial fraud for best recovery chances",
+                "Do NOT delete any evidence — even embarrassing content",
+                "Report to cybercrime.gov.in AND file FIR both",
+                "For bank fraud: report to bank within 3 days for full refund eligibility (RBI guidelines)"
+            ]
+        },
+        "civil": {
+            "title": "General Civil Dispute",
+            "required": [
+                "Written agreement / contract (if any)",
+                "Legal notice sent to the other party",
+                "Reply to legal notice (or proof of non-reply)",
+                "ID and address proof"
+            ],
+            "recommended": [
+                "All correspondence related to the dispute",
+                "Financial records (invoices, receipts, bank transfers)",
+                "Witness details",
+                "Expert opinions",
+                "Previous court orders (if any)",
+                "Photographs or video evidence"
+            ],
+            "tips": [
+                "Always send a legal notice before filing a civil suit",
+                "Consider mediation — it's faster and cheaper than court",
+                "Civil suits have limitation periods — check the Limitation Act 1963"
+            ]
+        },
+        "constitutional": {
+            "title": "Constitutional / Fundamental Rights Matter",
+            "required": [
+                "Evidence of fundamental rights violation",
+                "Government order / notification being challenged",
+                "Representation made to the authority (if any)"
+            ],
+            "recommended": [
+                "News reports supporting the issue",
+                "Data and statistics",
+                "Expert opinions",
+                "Affected persons' statements",
+                "Previous court orders on similar matters"
+            ],
+            "tips": [
+                "Constitutional matters should be handled by a senior advocate",
+                "PIL cannot be filed for personal grievances — it must be a public interest issue",
+                "File under Article 226 in High Court or Article 32 in Supreme Court"
+            ]
+        }
+    }
+}
